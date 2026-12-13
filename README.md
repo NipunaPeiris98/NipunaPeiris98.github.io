@@ -1,2 +1,2 @@
-# nipunapeiris98.github.io
+# NipunaPeiris98.github.io
 Professional portfolio | Engineering, Operations &amp; Continuous Improvement
