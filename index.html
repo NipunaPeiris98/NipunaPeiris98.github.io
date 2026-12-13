@@ -1,28 +1,147 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Professional portfolio spanning mechanical engineering, practical problem-solving, operational improvement and project delivery.">
-<title>Professional portfolio | Engineering &amp; Operations</title>
+<meta name="description" content="Nipuna Peiris — mechanical engineering, practical problem-solving and operational improvement.">
+<meta name="theme-color" content="#F7F7F4">
+<title>Nipuna Peiris | Engineering & Operations</title>
 <style>
-:root{--paper:#f5f5f0;--ink:#20262c;--accent:#38566a;--line:#a8adb2;--muted:#52616a;--white:#fff;--rule:#d6dadb}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.65}a{color:var(--accent);text-underline-offset:4px}a:focus-visible{outline:3px solid var(--accent);outline-offset:5px}.wrap{max-width:1080px;margin:auto;padding:0 32px}.mast{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:25px 0;border-bottom:1px solid var(--line)}.brand{font-size:15px;font-weight:700;letter-spacing:.045em}.nav{display:flex;flex-wrap:wrap;gap:24px}.nav a{font-size:14px;text-decoration:none;font-weight:600}.nav a:hover{text-decoration:underline}.hero{padding:90px 0 78px;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:52px;align-items:end}.eyebrow{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--accent);margin:0 0 20px}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(44px,7.3vw,82px);font-weight:700;line-height:1.04;letter-spacing:-.055em;margin-bottom:22px}h1 span{display:block;color:var(--accent)}.lead{max-width:580px;font-size:19px;color:var(--muted);line-height:1.65;margin-bottom:28px}.button{display:inline-block;text-decoration:none;background:var(--accent);color:var(--white);padding:12px 20px;border-radius:5px;font-size:14px;font-weight:700}.button:hover{background:var(--ink)}.credentials{border-left:2px solid var(--accent);padding:5px 0 5px 24px}.credential{padding:12px 0;border-bottom:1px solid var(--rule)}.credential:last-child{border:0}.credential strong{display:block;font-size:15px}.credential small{font-size:13px;color:var(--muted)}section{border-top:1px solid var(--line);padding:48px 0 56px}h2{font-size:32px;line-height:1.2;letter-spacing:-.035em;margin-bottom:12px}.section-intro{color:var(--muted);max-width:650px;margin-bottom:28px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.project{background:#fff;border:1px solid var(--rule);border-top:3px solid var(--accent);padding:24px;display:flex;flex-direction:column;min-height:238px}.project .eyebrow{font-size:10px;margin-bottom:15px;letter-spacing:.12em}.project h3{font-size:21px;line-height:1.3;letter-spacing:-.025em;margin-bottom:12px}.project p{color:var(--muted);font-size:15px;margin-bottom:0}.about{display:grid;grid-template-columns:1fr 1.5fr;gap:32px}.about p{max-width:650px;color:var(--muted)}footer{border-top:1px solid var(--line);padding:23px 0 40px;color:var(--muted);font-size:13px}.skip{position:absolute;left:10px;top:-100px;background:white;padding:10px;z-index:5}.skip:focus{top:10px}@media(max-width:760px){.wrap{padding:0 22px}.hero{grid-template-columns:1fr;gap:32px;padding:52px 0 44px}.grid{grid-template-columns:1fr}.project{min-height:0}.about{grid-template-columns:1fr;gap:5px}.mast{flex-wrap:wrap;gap:12px}.nav{gap:18px}section{padding:35px 0}h2{font-size:28px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root{
+  --paper:#F7F7F4;
+  --ink:#182B34;
+  --blue:#1764CF;
+  --green:#167451;
+  --blue-soft:#E8F0FC;
+  --green-soft:#E8F3ED;
+  --muted:#4D5F68;
+  --line:#D5DFE3;
+  --white:#fff;
+  --max:1120px
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:5px}
+.wrap{width:min(var(--max),calc(100% - 48px));margin-inline:auto}
+.skip{position:absolute;left:12px;top:-100px;background:var(--white);padding:12px;z-index:5}
+.skip:focus{top:12px}
+header{border-bottom:1px solid var(--line);background:rgba(247,247,244,.92);backdrop-filter:blur(6px)}
+header .wrap{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-size:16px;font-weight:780;letter-spacing:.04em;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:24px}
+nav a{font-size:14px;color:var(--muted);text-decoration:none}
+nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:64px;align-items:end;padding:96px 0 82px}
+.eyebrow{display:inline-block;margin:0 0 20px;padding:7px 12px;border-radius:999px;background:var(--green-soft);font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:var(--green)}
+h1,h2,h3,p{margin-top:0}
+h1{font-size:clamp(49px,7vw,89px);line-height:1.01;letter-spacing:-.065em;font-weight:760;margin-bottom:26px}
+h1 .blue{color:var(--blue)}
+h1 .green{color:var(--green)}
+.lead{font-size:clamp(17px,2vw,21px);line-height:1.55;max-width:640px;color:var(--muted);margin-bottom:30px}
+.actions{display:flex;gap:14px;flex-wrap:wrap}
+.button{display:inline-block;padding:12px 22px;text-decoration:none;font-weight:680;font-size:14px;border-radius:4px;transition:.18s ease}
+.button.primary{background:var(--blue);color:white;border:1px solid var(--blue)}
+.button.primary:hover{background:#124FA5;border-color:#124FA5}
+.button.secondary{background:transparent;color:var(--green);border:1px solid var(--green)}
+.button.secondary:hover{background:var(--white)}
+.profile{border-left:1px solid var(--line);padding:10px 0 10px 27px}
+.profile strong{display:block;font-size:17px}
+.profile p{margin-bottom:22px;color:var(--muted);font-size:14px}
+.profile p:last-child{margin-bottom:0}
+.section{padding:58px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(27px,4vw,40px);line-height:1.18;letter-spacing:-.035em;margin-bottom:25px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{border:1px solid var(--line);background:var(--white);padding:24px;border-radius:4px;min-height:210px;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;left:0;top:0;width:100%;height:4px;background:var(--green)}
+.card:nth-child(1)::before,.card:nth-child(3)::before{background:var(--blue)}
+.card:nth-child(1) .number,.card:nth-child(3) .number{color:var(--blue)}
+.number{color:var(--green);font-size:12px;letter-spacing:.12em;font-weight:780;margin-bottom:28px}
+.card h3{font-size:20px;line-height:1.3;letter-spacing:-.025em;margin-bottom:10px}
+.card p{font-size:15px;color:var(--muted);margin-bottom:0}
+.about{max-width:760px;color:var(--muted);font-size:17px}
+.about p:last-child{margin-bottom:0}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){
+  .hero{grid-template-columns:1fr;gap:40px;padding:62px 0 52px}
+  .cards{grid-template-columns:1fr}
+  .card{min-height:0}
+  .number{margin-bottom:15px}
+  .section{padding:42px 0}
+  header .wrap{min-height:65px;flex-wrap:wrap;padding:16px 0;gap:8px}
+  nav{gap:18px}
+  .wrap{width:calc(100% - 36px)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.button{transition:none}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="wrap">
-<header class="mast"><div class="brand">PROFESSIONAL PORTFOLIO</div><nav class="nav" aria-label="Main navigation"><a href="#work">Selected work</a><a href="#about">About</a></nav></header>
-<main id="main">
-<div class="hero">
-<div><p class="eyebrow">Engineering / Operations / Improvement</p><h1>Understand.<br>Solve.<span>Improve.</span></h1><p class="lead">Mechanical engineering and business graduate with practical experience in technical problem-solving, frontline operations and project delivery.</p><a class="button" href="#work">Explore my work</a></div>
-<aside class="credentials" aria-label="Academic background"><p class="eyebrow">Academic background</p><div class="credential"><strong>Bachelor of Engineering (Honours)</strong><small>Mechanical Engineering · Swinburne University of Technology</small></div><div class="credential"><strong>MBA (Advanced)</strong><small>Torrens University Australia</small></div></aside>
-</div>
-<section id="work" aria-labelledby="work-title"><p class="eyebrow">Selected experience</p><h2 id="work-title">Problems worth solving.</h2><p class="section-intro">A selection of work across technical research, operational improvement and project planning.</p><div class="grid">
-<article class="project"><p class="eyebrow">01 / Operational improvement</p><h3>Rotation compliance recovery</h3><p>Investigated system reliability, reporting and frontline workflows to improve service coverage in a live retail environment.</p></article>
-<article class="project"><p class="eyebrow">02 / Engineering research</p><h3>Metal additive manufacturing</h3><p>Evaluated the feasibility of rapid prototyping for steel fasteners through comparative materials testing and process research.</p></article>
-<article class="project"><p class="eyebrow">03 / Project delivery</p><h3>Education platform roadmap</h3><p>Coordinated a client-sponsored MBA project covering business model evaluation, risk assessment and implementation planning.</p></article>
-</div></section>
-<section class="about" id="about" aria-labelledby="about-title"><div><p class="eyebrow">Approach</p><h2 id="about-title">Practical by nature.</h2></div><div><p>I enjoy understanding how systems work, identifying why they fail and finding practical ways to make them better.</p><p>My interests span applied engineering, maintenance, service delivery and operational improvement. I prefer work that connects technical decisions with real-world outcomes.</p></div></section>
-</main><footer>Engineering · Operations · Continuous improvement</footer>
-</div></body></html>
+<header>
+  <div class="wrap">
+    <a class="brand" href="./">NIPUNA PEIRIS</a>
+    <nav aria-label="Main navigation">
+      <a href="#focus">Capabilities</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <section class="hero" aria-labelledby="intro">
+    <div>
+      <p class="eyebrow">Engineering / Operations / Improvement</p>
+      <h1 id="intro">Understand.<br><span class="blue">Solve.</span> <span class="green">Improve.</span></h1>
+      <p class="lead">Mechanical engineering and business graduate with practical technical experience and a focus on improving how real-world systems operate.</p>
+      <div class="actions">
+        <a class="button primary" href="#focus">Explore my capabilities</a>
+        <a class="button secondary" href="#about">About me</a>
+      </div>
+    </div>
+    <aside class="profile" aria-label="Qualifications and focus">
+      <p><strong>Mechanical Engineering (Honours)</strong>Swinburne University of Technology</p>
+      <p><strong>MBA (Advanced)</strong>Torrens University Australia</p>
+      <p><strong>Professional interests</strong>Applied engineering, maintenance, operations and continuous improvement.</p>
+    </aside>
+  </section>
+
+  <section id="focus" class="section" aria-labelledby="focus-title">
+    <p class="eyebrow">Where I contribute</p>
+    <h2 id="focus-title">Three complementary capabilities.</h2>
+    <div class="cards">
+      <article class="card">
+        <p class="number">01 / TECHNICAL</p>
+        <h3>Practical problem-solving</h3>
+        <p>Mechanical diagnostics, hands-on repairs, technical investigation and engineering research.</p>
+      </article>
+      <article class="card">
+        <p class="number">02 / OPERATIONS</p>
+        <h3>Systems improvement</h3>
+        <p>Investigating operational problems, improving processes and coordinating people and resources.</p>
+      </article>
+      <article class="card">
+        <p class="number">03 / DELIVERY</p>
+        <h3>Project and commercial thinking</h3>
+        <p>Evaluating alternatives, understanding cost and risk, and turning plans into practical actions.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="about" class="section" aria-labelledby="about-title">
+    <p class="eyebrow">About</p>
+    <h2 id="about-title">Engineering thinking, practical execution.</h2>
+    <div class="about">
+      <p>My background spans automotive work, engineering research, frontline operations and small-business experience. I enjoy understanding how things work, identifying what is holding them back and finding practical ways to make them better.</p>
+      <p>I am interested in roles that keep me close to real operations, equipment and people, with opportunities to learn and contribute across disciplines.</p>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Nipuna Peiris</span>
+    <span>Engineering · Operations · Continuous improvement</span>
+  </div>
+</footer>
+</body>
+</html>
